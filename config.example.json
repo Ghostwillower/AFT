@@ -1,0 +1,11 @@
+{
+  "interval": 1800,
+  "sources": ["cisa_kev", "nvd"],
+  "min_cvss": 7.0,
+  "keywords": [],
+  "max_notifications": 5,
+  "http_timeout": 30,
+  "nvd_lookback_days": 7,
+  "nvd_api_key": null,
+  "state_file": "~/.local/state/zeroday-scanner/state.json"
+}

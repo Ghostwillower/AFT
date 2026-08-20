@@ -1,0 +1,50 @@
+{
+  "resultsPerPage": 3,
+  "startIndex": 0,
+  "totalResults": 3,
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2026-3001",
+        "published": "2026-08-20T10:00:00.000",
+        "descriptions": [
+          {"lang": "en", "value": "Critical remote code execution in WidgetServer."},
+          {"lang": "es", "value": "Ejecucion remota de codigo."}
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {"cvssData": {"baseScore": 9.8, "baseSeverity": "CRITICAL"}}
+          ]
+        }
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-3002",
+        "published": "2026-08-20T11:00:00.000",
+        "descriptions": [
+          {"lang": "en", "value": "High severity SSRF in ProxyThing."}
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {"cvssData": {"baseScore": 7.5, "baseSeverity": "HIGH"}}
+          ]
+        }
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-3003",
+        "published": "2026-08-20T12:00:00.000",
+        "descriptions": [
+          {"lang": "en", "value": "Medium info leak that should be filtered out."}
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {"cvssData": {"baseScore": 5.3, "baseSeverity": "MEDIUM"}}
+          ]
+        }
+      }
+    }
+  ]
+}

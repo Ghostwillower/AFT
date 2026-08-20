@@ -1,0 +1,12 @@
+# Local runtime state / secrets
+config.json
+state.json
+*.state
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
